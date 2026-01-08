@@ -1,0 +1,253 @@
+@font-face {
+  font-family: "Flaticon";
+  src: url("../fonts/flaticon.eot");
+  src: url("../fonts/flaticon.eot?#iefix") format("embedded-opentype"),
+       url("../fonts/flaticon.woff2") format("woff2"),
+       url("../fonts/flaticon.woff") format("woff"),
+       url("../fonts/flaticon.ttf") format("truetype"),
+       url("../fonts/flaticon.svg#flaticon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: "Flaticon";
+    src: url("../fonts/flaticon.svg#Flaticon") format("svg");
+  }
+}
+
+.pxl-icon-active i.flaticon {
+    display: inline-flex;
+}
+
+[class^="flaticon-"], [class*=" flaticon-"] {
+    display: inline-flex;
+}
+
+[class^="flaticon-"]:before, [class*=" flaticon-"]:before,
+[class^="flaticon-"]:after, [class*=" flaticon-"]:after {   
+  font-family: Flaticon;
+  font-size: inherit;
+  font-style: normal;
+  font-weight: normal;
+}
+.flaticon-up-right-arrow:before {
+    content: "\f101";
+}
+.flaticon-eco:before {
+    content: "\f102";
+}
+.flaticon-candidate:before {
+    content: "\f103";
+}
+.flaticon-globe:before {
+    content: "\f104";
+}
+.flaticon-helmet:before {
+    content: "\f105";
+}
+.flaticon-worldwide:before {
+    content: "\f106";
+}
+.flaticon-solar-energy:before {
+    content: "\f107";
+}
+.flaticon-solar-cell:before {
+    content: "\f108";
+}
+.flaticon-wind-energy:before {
+    content: "\f109";
+}
+.flaticon-telephone-call:before {
+    content: "\f10a";
+}
+.flaticon-solar-panel:before {
+    content: "\f10b";
+}
+.flaticon-construction-worker:before {
+    content: "\f10c";
+}
+.flaticon-renewable-energy:before {
+    content: "\f10d";
+}
+.flaticon-dispenser:before {
+    content: "\f10e";
+}
+.flaticon-battery-charge:before {
+    content: "\f10f";
+}
+.flaticon-insurance:before {
+    content: "\f110";
+}
+.flaticon-twitter:before {
+    content: "\f111";
+}
+.flaticon-panel:before {
+    content: "\f112";
+}
+.flaticon-solar-energy-1:before {
+    content: "\f113";
+}
+.flaticon-turbine:before {
+    content: "\f114";
+}
+.flaticon-up-right-arrow-1:before {
+    content: "\f115";
+}
+.flaticon-business-expansion:before {
+    content: "\f116";
+}
+.flaticon-eco-house:before {
+    content: "\f117";
+}
+.flaticon-cross:before {
+    content: "\f118";
+}
+.flaticon-configuration:before {
+    content: "\f119";
+}
+.flaticon-technical-support:before {
+    content: "\f11a";
+}
+.flaticon-renewable-energy-1:before {
+    content: "\f11b";
+}
+.flaticon-construction-site:before {
+    content: "\f11c";
+}
+.flaticon-renewable-energy-2:before {
+    content: "\f11d";
+}
+.flaticon-instagram:before {
+    content: "\f11e";
+}
+.flaticon-linkedin-logo:before {
+    content: "\f11f";
+}
+.flaticon-right-arrow:before {
+    content: "\f120";
+}
+.flaticon-linkedin-big-logo:before {
+    content: "\f121";
+}
+.flaticon-google:before {
+    content: "\f122";
+}
+.flaticon-telephone:before {
+    content: "\f123";
+}
+.flaticon-abstract:before {
+    content: "\f124";
+}
+.flaticon-flash:before {
+    content: "\f125";
+}
+.flaticon-down-arrow:before {
+    content: "\f126";
+}
+.flaticon-maps-and-flags:before {
+    content: "\f127";
+}
+.flaticon-link:before {
+    content: "\f128";
+}
+.flaticon-excavator:before {
+    content: "\f129";
+}
+.flaticon-sketch:before {
+    content: "\f12a";
+}
+.flaticon-email:before {
+    content: "\f12b";
+}
+.flaticon-facebook-app-symbol:before {
+    content: "\f12c";
+}
+.flaticon-play:before {
+    content: "\f12d";
+}
+.flaticon-support:before {
+    content: "\f12e";
+}
+.flaticon-flask:before {
+    content: "\f12f";
+}
+.flaticon-valve:before {
+    content: "\f130";
+}
+.flaticon-sun-energy:before {
+    content: "\f131";
+}
+.flaticon-support-1:before {
+    content: "\f132";
+}
+.flaticon-design:before {
+    content: "\f133";
+}
+.flaticon-discussion:before {
+    content: "\f134";
+}
+.flaticon-youtube:before {
+    content: "\f135";
+}
+.flaticon-instagram-1:before {
+    content: "\f136";
+}
+.flaticon-consultation:before {
+    content: "\f137";
+}
+.flaticon-accounting:before {
+    content: "\f138";
+}
+.flaticon-medal:before {
+    content: "\f139";
+}
+.flaticon-industio-user:before {
+    content: "\f13a";
+}
+.flaticon-industio-add-user:before {
+    content: "\f13b";
+}
+.flaticon-industio-arrows:before {
+    content: "\f13c";
+}
+.flaticon-industio-date:before {
+    content: "\f13d";
+}
+.flaticon-industio-dola:before {
+    content: "\f13e";
+}
+.flaticon-industio-quoter:before {
+    content: "\f13f";
+}
+.flaticon-industio-time:before {
+    content: "\f140";
+}
+.flaticon-industio-map:before {
+    content: "\f141";
+}
+.flaticon-industio-search:before {
+    content: "\f142";
+}
+.flaticon-top:before {
+    content: "\f143";
+}
+.flaticon-bubble-chat:before {
+    content: "\f144";
+}
+.flaticon-chat:before {
+    content: "\f145";
+}
+.flaticon-right:before {
+    content: "\f146";
+}
+.flaticon-left:before {
+    content: "\f147";
+}
+.flaticon-back:before {
+    content: "\f148";
+}
+.flaticon-next:before {
+    content: "\f149";
+}
